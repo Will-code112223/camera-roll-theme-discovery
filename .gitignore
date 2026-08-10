@@ -1,0 +1,45 @@
+# Secrets and local configuration
+.env*
+!.env.example
+
+# Local student data and generated evidence
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+*-journal
+uploads/
+exports/
+outputs/
+tmp/
+work/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Logs and local audit artifacts
+*.log
+outbound_audit*.jsonl
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
